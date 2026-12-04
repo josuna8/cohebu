@@ -134,7 +134,7 @@ export default function App() {
           <a className="nav-phone" href={contact.phoneHref}>
             {contact.phone}
           </a>
-          <a className="btn btn-light" href={contact.clients} style={{ minHeight: '2.4rem', padding: '0.45rem 0.9rem' }}>
+          <a className="btn btn-light nav-clients" href={contact.clients} style={{ minHeight: '2.4rem', padding: '0.45rem 0.9rem' }}>
             Clientes
           </a>
           <button className="menu-btn" aria-label={menu ? 'Cerrar menú' : 'Abrir menú'} onClick={() => setMenu((v) => !v)}>
@@ -270,6 +270,17 @@ export default function App() {
         </section>
 
         <section className="catalog" id="catalogo">
+          <aside className="catalog-visual" aria-live="polite">
+            <img key={product.href} src={product.image} alt={product.title} />
+            <div className="shade" />
+            <div className="cap">
+              <span className="display">{product.title}</span>
+              <p>{product.line}</p>
+              <a className="btn btn-light catalog-visual-cta" href={product.href} target="_blank" rel="noreferrer">
+                Ver ficha
+              </a>
+            </div>
+          </aside>
           <div className="catalog-list">
             <span className="kicker">Todo el catálogo</span>
             <h2 className="display">Cada riesgo, su póliza</h2>
@@ -283,9 +294,21 @@ export default function App() {
                     onMouseEnter={() => setProduct(item)}
                     onFocus={() => setProduct(item)}
                   >
-                    <button type="button" onClick={() => setProduct(item)}>
-                      <strong>{item.title}</strong>
-                      <em>{item.line}</em>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setProduct(item)
+                        document.getElementById('catalogo')?.querySelector('.catalog-visual')?.scrollIntoView({
+                          behavior: 'smooth',
+                          block: 'nearest',
+                        })
+                      }}
+                    >
+                      <img className="prod-thumb" src={item.image} alt="" />
+                      <span>
+                        <strong>{item.title}</strong>
+                        <em>{item.line}</em>
+                      </span>
                     </button>
                     <a className="prod-go" href={item.href} target="_blank" rel="noreferrer">
                       Ficha
@@ -295,14 +318,6 @@ export default function App() {
               </div>
             ))}
           </div>
-          <aside className="catalog-visual">
-            <img src={product.image} alt="" />
-            <div className="shade" />
-            <div className="cap">
-              <span className="display">{product.title}</span>
-              <p>{product.line}</p>
-            </div>
-          </aside>
         </section>
 
         <section className="services" id="servicios">
