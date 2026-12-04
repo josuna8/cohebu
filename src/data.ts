@@ -145,39 +145,39 @@ export const catalog: { title: string; items: Product[] }[] = [
   {
     title: 'Auto',
     items: [
-      { title: 'Coche', line: 'Seguridad también al volante', href: 'https://cohebu.com/seguros-de-coche/', image: '/scenes/scene-coche.jpg' },
-      { title: 'Moto', line: 'Tú pones los límites', href: 'https://cohebu.com/seguros-de-moto/', image: '/scenes/scene-moto.jpg' },
-      { title: 'Por días', line: 'Tu seguro temporal, en 5 minutos', href: 'https://cohebu.com/seguros-por-dias/', image: '/scenes/scene-coche.jpg' },
-      { title: 'Camiones', line: 'Cobertura para el vehículo de trabajo', href: 'https://cohebu.com/seguros-de-camiones/', image: '/scenes/scene-empresa.jpg' },
-      { title: 'Vehículos eléctricos', line: 'Protección pensada para el eléctrico', href: 'https://cohebu.com/seguros-para-vehiculos-electricos/', image: '/scenes/scene-coche.jpg' },
+      { title: 'Coche', line: 'Seguridad también al volante', href: 'https://cohebu.com/seguros-de-coche/', image: '/scenes/cat-coche.jpg' },
+      { title: 'Moto', line: 'Tú pones los límites', href: 'https://cohebu.com/seguros-de-moto/', image: '/scenes/cat-moto.jpg' },
+      { title: 'Por días', line: 'Tu seguro temporal, en 5 minutos', href: 'https://cohebu.com/seguros-por-dias/', image: '/scenes/scene-dias.jpg' },
+      { title: 'Camiones', line: 'Cobertura para el vehículo de trabajo', href: 'https://cohebu.com/seguros-de-camiones/', image: '/scenes/scene-camiones.jpg' },
+      { title: 'Vehículos eléctricos', line: 'Protección pensada para el eléctrico', href: 'https://cohebu.com/seguros-para-vehiculos-electricos/', image: '/scenes/scene-electrico.jpg' },
     ],
   },
   {
     title: 'Patrimoniales',
     items: [
-      { title: 'Hogar', line: 'Como en casa, en ningún sitio', href: 'https://cohebu.com/seguros-de-hogar/', image: '/scenes/scene-hogar.jpg' },
-      { title: 'Comercio', line: 'Tu negocio, cubierto sin rodeos', href: 'https://cohebu.com/seguros-de-comercio/', image: '/scenes/scene-empresa.jpg' },
-      { title: 'Comunidades', line: 'El edificio, en orden', href: 'https://cohebu.com/seguros-de-comunidades/', image: '/scenes/scene-hogar.jpg' },
-      { title: 'Casas de madera', line: 'Construcción singular, póliza específica', href: 'https://cohebu.com/seguros-de-casas-de-madera/', image: '/scenes/scene-hogar.jpg' },
+      { title: 'Hogar', line: 'Como en casa, en ningún sitio', href: 'https://cohebu.com/seguros-de-hogar/', image: '/scenes/cat-hogar.jpg' },
+      { title: 'Comercio', line: 'Tu negocio, cubierto sin rodeos', href: 'https://cohebu.com/seguros-de-comercio/', image: '/scenes/scene-comercio.jpg' },
+      { title: 'Comunidades', line: 'El edificio, en orden', href: 'https://cohebu.com/seguros-de-comunidades/', image: '/scenes/scene-comunidades.jpg' },
+      { title: 'Casas de madera', line: 'Construcción singular, póliza específica', href: 'https://cohebu.com/seguros-de-casas-de-madera/', image: '/scenes/scene-madera.jpg' },
     ],
   },
   {
     title: 'Personales',
     items: [
-      { title: 'Decesos', line: 'Siempre la tranquilidad', href: 'https://cohebu.com/seguros-de-decesos/', image: '/scenes/scene-calma.jpg' },
-      { title: 'Vida', line: 'Asegurar lo que más importa', href: 'https://cohebu.com/seguro-de-vida/', image: '/scenes/scene-vida.jpg' },
-      { title: 'Salud', line: 'Un plan integral para la familia', href: 'https://cohebu.com/seguros-de-salud/', image: '/scenes/scene-salud.jpg' },
-      { title: 'Dependencia', line: 'Apoyo cuando la autonomía cambia', href: 'https://cohebu.com/seguro-de-dependencia/', image: '/scenes/scene-calma.jpg' },
+      { title: 'Decesos', line: 'Siempre la tranquilidad', href: 'https://cohebu.com/seguros-de-decesos/', image: '/scenes/cat-decesos.jpg' },
+      { title: 'Vida', line: 'Asegurar lo que más importa', href: 'https://cohebu.com/seguro-de-vida/', image: '/scenes/cat-vida.jpg' },
+      { title: 'Salud', line: 'Un plan integral para la familia', href: 'https://cohebu.com/seguros-de-salud/', image: '/scenes/cat-salud.jpg' },
+      { title: 'Dependencia', line: 'Apoyo cuando la autonomía cambia', href: 'https://cohebu.com/seguro-de-dependencia/', image: '/scenes/scene-dependencia.jpg' },
     ],
   },
   {
     title: 'Empresas',
     items: [
-      { title: 'Multirriesgo', line: 'La póliza, a la medida exacta', href: 'https://cohebu.com/seguros-multirriesgo-empresas/', image: '/scenes/scene-empresa.jpg' },
-      { title: 'Responsabilidad civil', line: 'Frente a daños a terceros', href: 'https://cohebu.com/seguros-de-responsabilidad-civil/', image: '/scenes/scene-empresa.jpg' },
-      { title: 'Convenio y accidentes', line: 'Lo que exige el convenio colectivo', href: 'https://cohebu.com/seguro-de-convenio-colectivo-o-accidentes/', image: '/scenes/scene-empresa.jpg' },
-      { title: 'D&O', line: 'Administradores y directores', href: 'https://cohebu.com/seguros-de-responsabilidad-civil-para-administradores-y-directores-do/', image: '/scenes/scene-empresa.jpg' },
-      { title: 'Ciber protección', line: 'El riesgo digital, cubierto', href: 'https://cohebu.com/ciber-proteccion/', image: '/scenes/scene-empresa.jpg' },
+      { title: 'Multirriesgo', line: 'La póliza, a la medida exacta', href: 'https://cohebu.com/seguros-multirriesgo-empresas/', image: '/scenes/cat-empresa.jpg' },
+      { title: 'Responsabilidad civil', line: 'Frente a daños a terceros', href: 'https://cohebu.com/seguros-de-responsabilidad-civil/', image: '/scenes/scene-rc.jpg' },
+      { title: 'Convenio y accidentes', line: 'Lo que exige el convenio colectivo', href: 'https://cohebu.com/seguro-de-convenio-colectivo-o-accidentes/', image: '/scenes/scene-convenio.jpg' },
+      { title: 'D&O', line: 'Administradores y directores', href: 'https://cohebu.com/seguros-de-responsabilidad-civil-para-administradores-y-directores-do/', image: '/scenes/scene-do.jpg' },
+      { title: 'Ciber protección', line: 'El riesgo digital, cubierto', href: 'https://cohebu.com/ciber-proteccion/', image: '/scenes/scene-ciber.jpg' },
     ],
   },
   {
@@ -189,11 +189,11 @@ export const catalog: { title: string; items: Product[] }[] = [
   {
     title: 'Exclusivos',
     items: [
-      { title: 'Viaje', line: 'Planea, escapa, disfruta', href: 'https://cohebu.com/seguro-de-viajes/', image: '/scenes/scene-viaje.jpg' },
-      { title: 'Defensa jurídica', line: 'Alguien de tu lado si hay conflicto', href: 'https://cohebu.com/seguros-de-defensa-juridica/', image: '/scenes/scene-calma.jpg' },
+      { title: 'Viaje', line: 'Planea, escapa, disfruta', href: 'https://cohebu.com/seguro-de-viajes/', image: '/scenes/cat-viaje.jpg' },
+      { title: 'Defensa jurídica', line: 'Alguien de tu lado si hay conflicto', href: 'https://cohebu.com/seguros-de-defensa-juridica/', image: '/scenes/scene-juridica.jpg' },
       { title: 'Embarcaciones', line: 'El barco, también asegurado', href: 'https://cohebu.com/seguros-de-embarcaciones/', image: '/scenes/scene-mar.jpg' },
-      { title: 'Objetos de arte', line: 'Piezas que no admite un hogar estándar', href: 'https://cohebu.com/seguros-de-objetos-de-arte/', image: '/scenes/scene-hogar.jpg' },
-      { title: 'Hermandades', line: 'Asociaciones y congregaciones', href: 'https://cohebu.com/seguros-de-hermandades-asociaciones-y-congregaciones/', image: '/scenes/scene-calma.jpg' },
+      { title: 'Objetos de arte', line: 'Piezas que no admite un hogar estándar', href: 'https://cohebu.com/seguros-de-objetos-de-arte/', image: '/scenes/scene-arte.jpg' },
+      { title: 'Hermandades', line: 'Asociaciones y congregaciones', href: 'https://cohebu.com/seguros-de-hermandades-asociaciones-y-congregaciones/', image: '/scenes/scene-hermandad.jpg' },
     ],
   },
 ]
@@ -335,19 +335,19 @@ export const news = [
     title: 'Llega COHEB_IA',
     text: 'COHEBU presenta su asistente virtual para dar un servicio más ágil, sin perder el trato de mediador.',
     href: 'https://cohebu.com/noticias/cohebu-mediadores-de-seguros-lanza-coheb_ia-un-asistente-virtual-para-ofrecer-un-servicio-mas-agil-a-sus-clientes/',
-    image: '/scenes/scene-empresa.jpg',
+    image: '/scenes/scene-noticia-ia.jpg',
   },
   {
     title: 'Certificado ICEA',
     text: 'El Certificado Nacional de Calidad de ICEA reconoce la forma de trabajar de la correduría.',
     href: 'https://cohebu.com/noticias/cohebu-recibe-el-certificado-nacional-de-calidad-de-icea/',
-    image: '/scenes/scene-calma.jpg',
+    image: '/scenes/scene-noticia-icea.jpg',
   },
   {
     title: 'Por qué un mediador',
     text: 'Antes de firmar una póliza, la pregunta útil no es cuál es la más barata, sino cuál es la apropiada.',
     href: 'https://cohebu.com/noticias/ventajas-de-recurrir-a-un-mediador-de-seguros/',
-    image: '/scenes/scene-hogar.jpg',
+    image: '/scenes/scene-noticia-mediador.jpg',
   },
 ]
 
