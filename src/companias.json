@@ -1,0 +1,556 @@
+[
+  {
+    "name": "Adeslas SegurCaixa",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 404 090"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "900 301 900"
+      },
+      {
+        "label": "Decesos",
+        "phone": "911 259 836"
+      }
+    ]
+  },
+  {
+    "name": "AEGON",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 632 000"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "917 221 777"
+      }
+    ]
+  },
+  {
+    "name": "AIG",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 677 400"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "912 754 683"
+      }
+    ]
+  },
+  {
+    "name": "Allianz",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "914 522 912"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "914 522 912"
+      },
+      {
+        "label": "Hogar y comercio",
+        "phone": "913 255 258"
+      },
+      {
+        "label": "Gestión de siniestros",
+        "phone": "914 100 629"
+      }
+    ]
+  },
+  {
+    "name": "ARAG",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "933 094 600"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "933 001 050"
+      },
+      {
+        "label": "A. en carretera (V. pesados)",
+        "phone": "934 858 919"
+      }
+    ]
+  },
+  {
+    "name": "Asefa",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "917 812 223"
+      }
+    ]
+  },
+  {
+    "name": "Asisa",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 101 021"
+      }
+    ]
+  },
+  {
+    "name": "Asociación Europea",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 311 590"
+      }
+    ]
+  },
+  {
+    "name": "Asset Ibérica",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "932 178 701"
+      }
+    ]
+  },
+  {
+    "name": "Aura",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "934 661 760"
+      },
+      {
+        "label": "Gestión de siniestros",
+        "phone": "961 134 223"
+      }
+    ]
+  },
+  {
+    "name": "AXA",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "918 070 055"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "911 119 543"
+      },
+      {
+        "label": "Hogar y comercio",
+        "phone": "918 070 055"
+      }
+    ]
+  },
+  {
+    "name": "Berkley",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "914 492 646"
+      }
+    ]
+  },
+  {
+    "name": "Caser",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 955 000"
+      }
+    ]
+  },
+  {
+    "name": "Catalana Occidente",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "932 220 212"
+      },
+      {
+        "label": "Asistencia médica",
+        "phone": "900 369 369"
+      }
+    ]
+  },
+  {
+    "name": "CESCE",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "911 931 999"
+      }
+    ]
+  },
+  {
+    "name": "DAS",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 828 020"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "935 202 270"
+      }
+    ]
+  },
+  {
+    "name": "Direct",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "918 378 735"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "900 300 100"
+      }
+    ]
+  },
+  {
+    "name": "DKV",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "976 506 000"
+      },
+      {
+        "label": "Asistencia médica",
+        "phone": "976 991 199"
+      },
+      {
+        "label": "A. desde el extranjero",
+        "phone": "+34 913 79 04 34"
+      },
+      {
+        "label": "Decesos",
+        "phone": "976 506 009"
+      },
+      {
+        "label": "Hogar",
+        "phone": "976 991 198"
+      }
+    ]
+  },
+  {
+    "name": "Europ Assistance",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 149 900"
+      }
+    ]
+  },
+  {
+    "name": "FIATC",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "917 015 757"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "900 302 020"
+      },
+      {
+        "label": "Gestión de siniestros",
+        "phone": "933 270 943"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "900 302 020"
+      },
+      {
+        "label": "Hogar",
+        "phone": "912 721 923"
+      }
+    ]
+  },
+  {
+    "name": "Fidelidade",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 901 759"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "913 917 851"
+      },
+      {
+        "label": "Hogar y comunidad",
+        "phone": "912 039 376"
+      }
+    ]
+  },
+  {
+    "name": "GENERALI",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "911 123 443"
+      }
+    ]
+  },
+  {
+    "name": "Génesis",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 112 236"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "900 201 520"
+      }
+    ]
+  },
+  {
+    "name": "Helvetia",
+    "lines": [
+      {
+        "label": "Asistencia en carretera",
+        "phone": "913 939 057"
+      },
+      {
+        "label": "Atención al cliente",
+        "phone": "954 593 239"
+      }
+    ]
+  },
+  {
+    "name": "HISCOX",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "915 159 900"
+      }
+    ]
+  },
+  {
+    "name": "Liberty",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "934 890 567"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "910 001 914"
+      },
+      {
+        "label": "Hogar y comercio",
+        "phone": "900 243 657"
+      }
+    ]
+  },
+  {
+    "name": "MAPFRE",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "918 366 240"
+      },
+      {
+        "label": "Gestión de siniestros",
+        "phone": "918 365 365"
+      },
+      {
+        "label": "Hogar y comercio",
+        "phone": "918 366 187"
+      }
+    ]
+  },
+  {
+    "name": "Mutua Madrileña",
+    "lines": [
+      {
+        "label": "Teléfono alternativo",
+        "phone": "915 578 322"
+      }
+    ]
+  },
+  {
+    "name": "MARKEL",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "917 886 150"
+      }
+    ]
+  },
+  {
+    "name": "Mutua de Propietarios",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "918 251 174"
+      },
+      {
+        "label": "Asistencia 24h",
+        "phone": "918 251 174"
+      },
+      {
+        "label": "Atención mediadores",
+        "phone": "934 873 020"
+      }
+    ]
+  },
+  {
+    "name": "OCASO",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 320 032"
+      },
+      {
+        "label": "Decesos",
+        "phone": "900 141 516"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "915 420 203"
+      }
+    ]
+  },
+  {
+    "name": "Patria Hispana",
+    "lines": [
+      {
+        "label": "Teléfono alternativo",
+        "phone": "914 355 500"
+      }
+    ]
+  },
+  {
+    "name": "Pelayo",
+    "lines": [
+      {
+        "label": "Teléfono alternativo",
+        "phone": "915 200 500"
+      }
+    ]
+  },
+  {
+    "name": "Plus Ultra",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "917 838 383"
+      },
+      {
+        "label": "A. desde el extranjero",
+        "phone": "+34 917 83 83 50"
+      }
+    ]
+  },
+  {
+    "name": "Preventiva",
+    "lines": [
+      {
+        "label": "Teléfono alternativo",
+        "phone": "900 203 010"
+      }
+    ]
+  },
+  {
+    "name": "Previsión Mallorquina",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 103 057"
+      }
+    ]
+  },
+  {
+    "name": "RACE",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 100 992"
+      },
+      {
+        "label": "Asistencia en carretera",
+        "phone": "900 112 222"
+      }
+    ]
+  },
+  {
+    "name": "REALE",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "914 081 411"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "912 741 375"
+      },
+      {
+        "label": "Gestión de siniestros",
+        "phone": "918 073 737"
+      }
+    ]
+  },
+  {
+    "name": "Sanitas",
+    "lines": [
+      {
+        "label": "Asistencia médica",
+        "phone": "917 522 902"
+      },
+      {
+        "label": "Urgencias",
+        "phone": "917 522 901"
+      },
+      {
+        "label": "A. desde el extranjero",
+        "phone": "+34 913 45 65 84"
+      },
+      {
+        "label": "Atención al cliente",
+        "phone": "910 284 050"
+      }
+    ]
+  },
+  {
+    "name": "Santalucía",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "900 242 020"
+      }
+    ]
+  },
+  {
+    "name": "Surne",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "944 792 200"
+      }
+    ]
+  },
+  {
+    "name": "Zurich",
+    "lines": [
+      {
+        "label": "Atención al cliente",
+        "phone": "913 755 755"
+      },
+      {
+        "label": "Asistencia en viaje",
+        "phone": "934 165 040"
+      },
+      {
+        "label": "Hogar y comercio",
+        "phone": "934 165 046"
+      }
+    ]
+  }
+]
